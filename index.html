@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Gestión de Tareas</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+    <div class="container">
+        <h1>TaskFlow</h1>
+        <form id="formTarea">
+            <input type="text" id="description" placeholder="Descripción" required>
+            <input type="date" id="fechaLimite" required>
+            <button type="submit">Agregar Tarea</button>
+        </form>
+        <ul id="listaTareas"></ul>
+    </div>
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
